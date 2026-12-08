@@ -25,3 +25,5 @@ author's own integrations `gladys-ipx800` and `gladys-ecodevices`
 
 `test/kit/` copies parts of the shared test kit of the same author
 (Apache-2.0); it is not in the image.
+
+GCE Electronics and its logo are trademarks of GCE Electronics. This integration is unofficial and is not affiliated with, endorsed or sponsored by GCE Electronics.

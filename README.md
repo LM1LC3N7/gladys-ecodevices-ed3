@@ -44,3 +44,5 @@ npm run format:check
 See `CLAUDE.md` (architecture, rules) and `TODO.md` (status, decisions).
 Licensed under the Apache License 2.0; sources credited in
 `THIRD_PARTY_NOTICES.md`.
+
+GCE Electronics and its logo are trademarks of GCE Electronics. This integration is unofficial and is not affiliated with, endorsed or sponsored by GCE Electronics.

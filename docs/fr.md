@@ -333,3 +333,5 @@ remet pas. Ils reviennent à la première lecture réussie.
 - L’intégration lit l’API HTTP locale, pas le MQTT de l’ED3.
 - Trois ED3 au plus par intégration.
 - http seulement (l’ED3 répond en http sur le réseau local).
+
+GCE Electronics et son logo sont des marques de GCE Electronics. Cette intégration est non officielle, sans lien avec GCE Electronics ni approuvée par GCE Electronics.

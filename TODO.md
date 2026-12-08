@@ -397,3 +397,4 @@ set by hand).
       `ID_Logger_pulse` absent (published as before, unit not checked); m4,
       the reviewer's s2 test (a C0 created, frozen then resumed) in
       test/cce66.test.js.
+- 2026-12-08 — Logo: permitted; https://www.gce-electronics.com/mentions-legales/ only a general site-content clause (no clause on logos or marks), holder GCE ELECTRONICS read there and in the footer; logo = https://www.gce-electronics.com/wp-content/uploads/2026/08/GCE-electronics-logo-horizontal-V2.png (header logo).

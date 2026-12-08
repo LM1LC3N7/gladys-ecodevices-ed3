@@ -312,3 +312,5 @@ bring them back. They come back with the first read that succeeds.
 - The integration reads the local HTTP API, not the MQTT of the ED3.
 - Three ED3 at most per integration.
 - http only (the ED3 answers over http on the local network).
+
+GCE Electronics and its logo are trademarks of GCE Electronics. This integration is unofficial and is not affiliated with, endorsed or sponsored by GCE Electronics.
